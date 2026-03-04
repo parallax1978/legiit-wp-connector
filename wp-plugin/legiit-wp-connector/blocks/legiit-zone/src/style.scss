@@ -1,0 +1,86 @@
+/**
+ * Legiit Zone — Front-end styles (minimal).
+ */
+
+.legiit-zone {
+	margin: 1em 0;
+
+	&__subheadline,
+	&__intro {
+		font-size: 1.125rem;
+		line-height: 1.6;
+	}
+
+	&__cta-button {
+		display: inline-block;
+		padding: 0.75em 1.5em;
+		background: #3858e9;
+		color: #fff;
+		text-decoration: none;
+		border-radius: 4px;
+		font-weight: 600;
+		transition: background 0.2s;
+
+		&:hover {
+			background: #2a44c0;
+			color: #fff;
+		}
+	}
+
+	&__trust-list {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 1em;
+		list-style: none;
+		padding: 0;
+		margin: 0;
+
+		li {
+			padding: 0.5em 1em;
+			background: #f0f0f0;
+			border-radius: 4px;
+			font-size: 0.875rem;
+		}
+	}
+
+	&__faq {
+		margin: 0;
+
+		dt {
+			font-weight: 700;
+			margin-top: 1em;
+		}
+
+		dd {
+			margin-left: 0;
+			margin-top: 0.25em;
+		}
+	}
+
+	&__testimonial {
+		border-left: 3px solid #3858e9;
+		padding: 0.5em 1em;
+		margin: 1em 0;
+
+		footer {
+			margin-top: 0.5em;
+			font-size: 0.875rem;
+		}
+	}
+
+	&__role {
+		color: #666;
+	}
+
+	&__steps {
+		padding-left: 1.5em;
+
+		li {
+			margin-bottom: 1em;
+
+			p {
+				margin: 0.25em 0 0;
+			}
+		}
+	}
+}

@@ -1,0 +1,53 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "legiit/zone",
+	"version": "1.0.0",
+	"title": "Legiit Safe Edit Zone",
+	"category": "design",
+	"icon": "shield",
+	"description": "A safe-edit zone that can be remotely updated by Legiit Dashboard.",
+	"keywords": [ "legiit", "zone", "safe", "edit" ],
+	"supports": {
+		"html": false,
+		"anchor": false,
+		"reusable": false
+	},
+	"textdomain": "legiit-wp-connector",
+	"attributes": {
+		"zoneId": {
+			"type": "string",
+			"default": ""
+		},
+		"zoneType": {
+			"type": "string",
+			"default": "hero_headline",
+			"enum": [
+				"hero_headline",
+				"hero_subheadline",
+				"primary_cta",
+				"trust_strip",
+				"faq_block",
+				"testimonials_block",
+				"service_h1",
+				"service_intro",
+				"service_steps"
+			]
+		},
+		"data": {
+			"type": "object",
+			"default": {}
+		},
+		"lastUpdated": {
+			"type": "number",
+			"default": 0
+		},
+		"lastUpdatedBy": {
+			"type": "string",
+			"default": ""
+		}
+	},
+	"editorScript": "file:./build/index.js",
+	"editorStyle": "file:./build/index.css",
+	"style": "file:./build/style-index.css"
+}

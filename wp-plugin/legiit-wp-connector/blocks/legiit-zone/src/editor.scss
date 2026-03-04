@@ -1,0 +1,50 @@
+/**
+ * Legiit Zone — Editor styles.
+ */
+
+.legiit-zone {
+	border: 2px dashed #3858e9;
+	border-radius: 6px;
+	padding: 16px;
+	position: relative;
+	margin: 12px 0;
+	background: #f8f9ff;
+
+	&__header {
+		display: flex;
+		align-items: center;
+		gap: 8px;
+		margin-bottom: 12px;
+	}
+
+	&__badge {
+		background: #3858e9;
+		color: #fff;
+		font-size: 11px;
+		font-weight: 600;
+		padding: 2px 8px;
+		border-radius: 3px;
+		text-transform: uppercase;
+		letter-spacing: 0.5px;
+	}
+
+	&__type {
+		font-size: 13px;
+		color: #555;
+		font-weight: 500;
+	}
+
+	&__body {
+		.components-base-control {
+			margin-bottom: 8px;
+		}
+	}
+
+	&__list-item {
+		border: 1px solid #ddd;
+		border-radius: 4px;
+		padding: 8px;
+		margin-bottom: 8px;
+		background: #fff;
+	}
+}
